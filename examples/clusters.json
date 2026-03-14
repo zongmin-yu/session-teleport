@@ -1,0 +1,10 @@
+{
+  "my-gpu-server": {
+    "ssh_alias": "gpu-server",
+    "repo_base": "/home/username/repos",
+    "claude_projects": "/home/username/.claude/projects",
+    "project_slug": "auto",
+    "default_cwd": "/home/username/repos/my-project",
+    "notes": "Example only. Replace with your SSH alias and remote repo path."
+  }
+}

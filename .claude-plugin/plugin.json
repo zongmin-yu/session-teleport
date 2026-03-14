@@ -1,0 +1,18 @@
+{
+  "name": "session-teleport",
+  "version": "0.1.0",
+  "description": "Move active Claude Code workflows between machines without losing the thread",
+  "author": {
+    "name": "zongmin-yu"
+  },
+  "homepage": "https://github.com/zongmin-yu/session-teleport#readme",
+  "repository": "https://github.com/zongmin-yu/session-teleport",
+  "license": "MIT",
+  "keywords": [
+    "session-teleport",
+    "remote",
+    "hpc",
+    "tmux",
+    "handoff"
+  ]
+}
